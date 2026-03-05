@@ -3,7 +3,7 @@ from product_manager import ProductManager
 from cart import Cart
 
 manager = ProductManager()
-p1 = Product("gaming laptop", 1500, 2)
+p1 = Product("ultra gaming laptop", 2500, 1)
 p2 = Product("mis", 30, 10)
 
 manager.add_product(p1)
