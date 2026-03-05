@@ -1,16 +1,15 @@
 from product import Product
 from product_manager import ProductManager
+from cart import Cart
 
 manager = ProductManager()
-
-p1 = Product("laptop", 1200, 5)
+p1 = Product("gaming laptop", 1500, 2)
 p2 = Product("mis", 30, 10)
-p3 = Product("tastatura", 80, 7)
 
 manager.add_product(p1)
 manager.add_product(p2)
-manager.add_product(p3)
 
-print("trenutni inventar u prodavnici:")
-manager.display_all_products()
-print(f"ukupna vrijednost inventara: {manager.total_inventory_value()} km")
+my_cart = Cart()
+my_cart.add_to_cart(p1)
+
+print(f"ukupno za naplatu: {my_cart.calculate_total()} km")
